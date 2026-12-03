@@ -23,7 +23,7 @@ More: [01-professional-statement](01-professional-statement/)
 | 03 | [Network structure and security analysis](03-network-structure-and-security-analysis/) | Network protocols, Traffic analysis (DNS/ICMP, SYN flood), brute force incident, network hardening, NIST CSF incident response | ✅ |
 | 04 | [Linux file permissions](04-linux-file-permissions/) | Managing file and directory permissions from the Linux command line | ✅ |
 | 05 | [SQL queries with filters](05-sql-queries-with-filters/) | Querying security logs and data with SQL | ✅ |
-| 06 | Vulnerability assessment for a small business | Identifying threats, vulnerabilities and risk | 🔜 |
+| 06 | [Vulnerability assessment](06-vulnerability-assessment/) | Risk assessment with NIST SP 800-30, threat sources and events, risk scoring, remediation plan | ✅ |
 | 07 | Incident handler's journal | Documenting and investigating security incidents | 🔜 |
 | 08 | Parsing a text file with Python | Automating a security task with Python | 🔜 |
 
