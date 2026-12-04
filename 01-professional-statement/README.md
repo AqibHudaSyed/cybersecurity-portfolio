@@ -18,5 +18,6 @@
 | v1 | Oct 2026 | First draft after Course 1 |
 | v2 | Nov 2026 | Added security audit and compliance experience (NIST CSF, PCI DSS, GDPR, SOC 2) after Course 2 |
 | v3 | Nov 2026 | Added traffic analysis, incident reports and network/OS hardening after Course 3 |
+| v4 | Dec 2026 | Added Linux, SQL and vulnerability assessment after Courses 4 and 5 |
 
 *This statement is updated as I complete new projects and learn new skills.*
