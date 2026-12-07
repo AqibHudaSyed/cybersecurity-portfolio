@@ -1,6 +1,6 @@
 # Professional Statement
 
-> Results-driven IT professional with over five years of experience in systems administration and network infrastructure, including capturing and analysing packets with tcpdump and Wireshark to troubleshoot VoIP outages, now transitioning into cybersecurity as an ISC2 CC holder. I am committed to protecting organizations and the people they serve by keeping data confidential, accurate, and available. In my projects, I have done a security audit against the NIST CSF, PCI DSS, GDPR and SOC 2, analysed DNS, ICMP and SYN flood traffic, written incident reports using the NIST CSF, and recommended network and OS hardening. I have also managed Linux file permissions, filtered login records with SQL and written a vulnerability assessment with a risk-based remediation plan. I am passionate about using network and threat analysis to detect issues early and harden enterprise environments against evolving cyber risks.
+> Results-driven IT professional with over five years of experience in systems administration and network infrastructure, including capturing and analysing packets with tcpdump and Wireshark to troubleshoot VoIP outages, now transitioning into cybersecurity as an ISC2 CC holder. I am committed to protecting organizations and the people they serve by keeping data confidential, accurate, and available. In my projects, I have done a security audit against the NIST CSF, PCI DSS, GDPR and SOC 2, analysed DNS, ICMP and SYN flood traffic, written incident reports using the NIST CSF, and recommended network and OS hardening. I have also managed Linux file permissions, filtered login records with SQL and written a vulnerability assessment with a risk-based remediation plan, investigated a suspicious file with VirusTotal and tested Suricata rules for intrusion detection. I am passionate about using network and threat analysis to detect issues early and harden enterprise environments against evolving cyber risks.
 
 ## What it's built on
 
@@ -8,7 +8,7 @@
 |---|---|
 | **Experience** | 5+ years in systems administration, IT support and network troubleshooting, including packet capture and analysis during outages |
 | **Values** | Protecting the confidentiality, integrity and availability (CIA) of data and systems |
-| **Strengths** | Packet capture and analysis (tcpdump, Wireshark), security audits, incident reports, network hardening |
+| **Strengths** | Packet capture and analysis (tcpdump, Wireshark), security audits, incident reports, network hardening, threat investigation (VirusTotal), IDS rules (Suricata) |
 | **Goal** | Help organizations harden their environments, with a focus on cloud security and security operations |
 
 ## Version history
