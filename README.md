@@ -24,7 +24,7 @@ More: [01-professional-statement](01-professional-statement/)
 | 04 | [Linux file permissions](04-linux-file-permissions/) | Managing file and directory permissions from the Linux command line | ✅ |
 | 05 | [SQL queries with filters](05-sql-queries-with-filters/) | Querying security logs and data with SQL | ✅ |
 | 06 | [Vulnerability assessment](06-vulnerability-assessment/) | Risk assessment with NIST SP 800-30, threat sources and events, risk scoring, remediation plan | ✅ |
-| 07 | Incident handler's journal | Documenting and investigating security incidents | 🔜 |
+| 07 | [Incident handler's journal](07-incident-handlers-journal/) | Documenting and investigating security incidents | ✅ |
 | 08 | Parsing a text file with Python | Automating a security task with Python | 🔜 |
 
 ---
