@@ -20,6 +20,6 @@
 | v3 | Nov 2026 | Added traffic analysis, incident reports and network/OS hardening after Course 3 |
 | v4 | Dec 2026 | Added Linux, SQL and vulnerability assessment after Courses 4 and 5 |
 | v5 | Dec 2026 | Added threat investigation and IDS work after Course 6 |
-| v6 | Dec 2026 | Corrected my experience roles and added Python automation after Course 7 |
+| v6 | Dec 2026 | Added Python automation after Course 7 |
 
 *This statement is updated as I complete new projects and learn new skills.*
