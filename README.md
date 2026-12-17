@@ -41,7 +41,7 @@ More: [01-professional-statement](01-professional-statement/)
 
 ## Certifications
 
-- ISC2 Certified in Cybersecurity (CC)
+- ISC2 Certified in Cybersecurity (CC) ([verify](https://www.credly.com/badges/5c4c9baf-62c8-4393-95e2-cacbe01614fd))
 - Google Cybersecurity Professional Certificate ([verify](https://www.coursera.org/account/accomplishments/professional-cert/K11T0JWOYDB1))
 
 ---
