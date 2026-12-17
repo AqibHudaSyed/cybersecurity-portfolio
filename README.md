@@ -42,7 +42,7 @@ More: [01-professional-statement](01-professional-statement/)
 ## Certifications
 
 - ISC2 Certified in Cybersecurity (CC)
-- Google Cybersecurity Professional Certificate (in progress)
+- Google Cybersecurity Professional Certificate ([verify](https://www.coursera.org/account/accomplishments/professional-cert/K11T0JWOYDB1))
 
 ---
 
